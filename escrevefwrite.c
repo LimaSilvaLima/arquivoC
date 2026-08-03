@@ -3,15 +3,15 @@
 
 int main() {
 
-    FILE *arq = fopen("arquivos/arquivo01.txt", "r");
+    FILE *arq = fopen("arquivos/arquivo01.txt", "w");
     if (arq == NULL) {
         printf("\nErro na abertura do arquivo.\n");
         exit(1);
     }
 
-    int a;
-    double b;
-    char str[6];
+    int a; a = 10;
+    double b; b = 3.14;
+    char str[6] = "Teste";
 
     fwrite(&a, sizeof(int), 1, arq);
     fwrite(&b, sizeof(double), 1, arq);
